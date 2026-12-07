@@ -1,0 +1,22 @@
+
+# Python
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local data
+*.db
+*.sqlite3
+
+# Generated files
+*.log
+
+# Temporary restoration backups
+*.before_sim_only

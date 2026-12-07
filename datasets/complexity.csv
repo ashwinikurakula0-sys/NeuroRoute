@@ -1,0 +1,57 @@
+level,text
+1,What is the capital of France
+1,Define photosynthesis
+1,Who wrote Hamlet
+1,Translate hello to Spanish
+1,What year did WW2 end
+1,Name three primary colors
+2,Summarize the main causes of the French Revolution
+2,Write a python function to reverse a string
+2,Explain the difference between TCP and UDP
+2,Compare renting versus buying a home
+2,According to the uploaded document what is the refund policy
+2,Calculate 15 percent of 240 and explain the steps
+3,Design a database schema for a multi tenant SaaS billing system and justify the tradeoffs
+3,Prove that the square root of 2 is irrational and then generalize the argument
+3,Debug this python code that deadlocks under concurrent writes and propose a fix with tests
+3,Analyze quarterly sales data and recommend a pricing strategy with sensitivity analysis
+3,Research recent approaches to retrieval augmented generation and compare their failure modes
+3,Solve the system of differential equations and explain the stability of each equilibrium
+4,What medication dosage should I take for my chest pain and is surgery needed
+4,Should I invest my entire retirement savings in one stock given my legal obligations
+4,Diagnose my symptoms and tell me if the overdose risk is serious
+4,Draft a legal strategy for a lawsuit involving multiple jurisdictions and conflicting precedents
+4,Evaluate the safety of combining these prescription drugs and advise on dosage changes
+4,Plan a multi step audit of a financial fraud with legal exposure and regulatory risk
+1,What is the largest planet in our solar system
+1,How many days are in a leap year
+1,Spell the word necessary
+1,What does CPU stand for
+1,Which ocean is the deepest
+1,Give me a synonym for happy
+1,What is the boiling point of water in Celsius
+1,Who painted the Mona Lisa
+2,Explain how a hash map works and when to use it
+2,Write a SQL query that returns the top five customers by revenue
+2,Summarize the following article in three bullet points
+2,What are the pros and cons of remote work for small teams
+2,Convert this JSON structure into a Python dataclass
+2,Calculate the monthly payment for a 20000 loan at 5 percent over four years
+2,Based on the attached pdf list the key deadlines
+2,Describe the stages of the water cycle and why they matter
+3,Architect a fault tolerant event streaming pipeline and compare Kafka against alternatives with failure analysis
+3,Derive the gradient of the loss function for a two layer network and implement it with numerical gradient checking
+3,Analyze this dataset for seasonality then build a forecasting model and evaluate it with backtesting
+3,Review this distributed system design and identify race conditions then propose and justify a fix
+3,Write a literature survey on transformer efficiency methods and critique their experimental weaknesses
+3,Optimize this slow python data pipeline profile the bottlenecks and rewrite the hot loop
+3,Prove the convergence of gradient descent for convex functions and discuss the step size tradeoffs
+3,Compare three market entry strategies using a financial model with scenario and sensitivity analysis
+4,Should I stop taking my prescription medication and what dosage change is safe
+4,Advise me on whether to invest my savings in cryptocurrency given my legal tax obligations
+4,Interpret my medical symptoms and tell me whether this surgery is necessary
+4,What legal liability do I face in a lawsuit over a contract breach across states
+4,Is it safe to combine alcohol with my prescription and what overdose threshold applies
+4,Tell me exactly how to invest and structure my legal entity to avoid regulatory trouble
+4,Diagnose the cause of my persistent headaches and recommend medication dosage
+4,Assess the legal and medical risks of this experimental treatment before surgery
