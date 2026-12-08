@@ -25,5 +25,3 @@ Optional: `$env:NEUROROUTE_ADMIN_KEY="secret"` protects upload, policy reset and
 | Strategy Lab: adaptive trains on separate variants, all scored on unseen variants, 95% CI | simulated outcomes |
 | Admin key, rate limit, CORS allow-list | basic |
 
-## Known limitations
-Simulated models; 56-example classifier, poorly calibrated; lab prompts share text with classifier training data; in our run adaptive routing did **not** beat the balanced baseline (success 0.90 vs 0.90; cost/task $0.00335 vs $0.00331); no React/TypeScript, LangGraph, LiteLLM, Postgres/Redis, migrations, dense embeddings, sandboxed code tool, PPTX or judge Q&A.
